@@ -2,13 +2,6 @@
 
 ### Crypto-native Growth Operator | SDR | GTM Engineering & Automation
 
-- What I build now
-Outbound systems: prospect lists in Clay, enriched with buying signals and AI-personalised outreach, plus LinkedIn and email sequences that start real conversations. 
-
-- Lead routing and lifecycle automation: n8n, Make, Zapier and Airtable, connected through APIs and webhooks.
-
-- Agentic workflows with Claude Code: I use MCPs, CLIs and structured context (CLAUDE.md) to build faster and have workflows run with little manual effort.
-
 Some things I've built recently:
 - A signal-based outbound pipeline (Outscraper → Clay → Snov.io) that turned 450+ raw agency listings into 80+ verified CEO contacts. It flagged 90+ agencies hiring for SDR or growth roles, and the first send went 30/30 delivered with 0 bounces.
 
@@ -28,15 +21,15 @@ Some things I've built recently:
 
 ### 🛠️ What I'm Working On
 - **GTM Engineering & Lead Generation:** Clay, Apollo, Apify, Snov.io
-- **Automation & AI Workflows:** n8n, Make, Zapier
-- **Outbound & Sales Development:** LinkedIn prospecting, campaign execution, lead enrichment
-- **AI-Assisted Building:** Claude Code, Command Code
+- Lead routing and lifecycle automation: n8n, Make, Zapier, and Airtable, connected through APIs and webhooks.
+- **Outbound & Sales Development:** LinkedIn prospecting, campaign execution, lead enrichment and LinkedIn and email sequences
+- **AI-Assisted Building:** Claude Code, Command Code, MCP, CLI and API integration.
 - **Growth:** Content strategy, community-led growth, and experimentation
 
 ### 🔗 Explore My Work
 - 🌐 [Portfolio](https://blessingchikaportfolio.lovable.app/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/blessingchika)
-- 🔗 [Linktree](https://linktr.ee/blessing.chika)
+
 
 I'm always open to collaborating with startups, GTM teams, and builders exploring growth, automation, and Web3. Let's build something useful!
 I love travelling
