@@ -22,7 +22,7 @@ Some things I've built recently:
 ### 🛠️ What I'm Working On
 - **GTM Engineering & Lead Generation:** Clay, Apollo, Apify, Snov.io
 - Lead routing and lifecycle automation: n8n, Make, Zapier, and Airtable, connected through APIs and webhooks.
-- **Outbound & Sales Development:** LinkedIn prospecting, campaign execution, lead enrichment and LinkedIn and email sequences
+- **Outbound & Sales Development:** LinkedIn prospecting, campaign execution, lead enrichment, and LinkedIn and email sequences
 - **AI-Assisted Building:** Claude Code, Command Code, MCP, CLI and API integration.
 - **Growth:** Content strategy, community-led growth, and experimentation
 
@@ -32,5 +32,5 @@ Some things I've built recently:
 
 
 I'm always open to collaborating with startups, GTM teams, and builders exploring growth, automation, and Web3. Let's build something useful!
-I love travelling
-<img width="1536" height="1024" alt="Pastel Web3 Growth Portfolio Profile" src="https://github.com/user-attachments/assets/0f4faadd-63a8-48c2-89e8-2cfb72afdc6b" />
+<img width="1536" height="1024" alt="Blessing Chika_ Work at a Glance" src="https://github.com/user-attachments/assets/be1daa60-88e7-4c81-8dec-766d9e8131b0" />
+
